@@ -1,0 +1,23 @@
+{
+  "n_traces": 15,
+  "total_references": 3480000,
+  "page_mapping": "page_id = LBA // (PAGE_SIZE/512)",
+  "refs_per_trace": {
+    "WebSearch_1": 240000,
+    "WebSearch_2": 240000,
+    "WebSearch_3": 240000,
+    "Financial_1": 280000,
+    "Financial_2": 280000,
+    "Mail_1": 180000,
+    "Mail_2": 180000,
+    "Media_1": 200000,
+    "Media_2": 200000,
+    "OLTP_1": 260000,
+    "OLTP_2": 260000,
+    "Scientific_1": 220000,
+    "Scientific_2": 220000,
+    "Mixed_1": 240000,
+    "Mixed_2": 240000
+  },
+  "dataset": "AdaptCache synthetic benchmark v2 (phase-mixed) \u2014 see DATASET.md"
+}

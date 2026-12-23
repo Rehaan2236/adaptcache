@@ -1,0 +1,21 @@
+      trace  window_id label  faults_FIFO  faults_LRU  faults_LFU  faults_ARC
+WebSearch_1          0   ARC         2808        2807        3956        2726
+WebSearch_1          1   ARC          650         588         700         552
+WebSearch_1          2   ARC         1420        1322        2262        1258
+WebSearch_1          3   ARC         1209        1130        1132        1106
+WebSearch_1          4   ARC         2598        2466        2616        2465
+WebSearch_1          5   LRU         2785        2726        3061        2747
+WebSearch_1          6   ARC         2471        2445        3219        2426
+WebSearch_1          7   ARC         1420        1370        1416        1288
+WebSearch_1          8   ARC         1365        1225        2384        1158
+WebSearch_1          9   ARC         1387         964        2101         924
+WebSearch_1         10   ARC         1181         904        2040         818
+WebSearch_1         11   LRU         1440        1337        1552        1342
+WebSearch_1         12   LRU         2237        2173        2387        2184
+WebSearch_1         13   ARC         1430        1227        2585        1127
+WebSearch_1         14   ARC          891         678        1002         661
+WebSearch_1         15   LRU         1655        1424        2232        1467
+WebSearch_1         16   ARC         1560        1424        1761        1323
+WebSearch_1         17   ARC         1306        1117        1346        1107
+WebSearch_1         18   ARC         1227        1021        1746        1012
+WebSearch_1         19   LRU         3779        3777        3905        3789

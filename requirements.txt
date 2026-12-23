@@ -1,0 +1,10 @@
+# AdaptCache — Python 3.10+
+scikit-learn>=1.3
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+pyarrow>=14.0
+joblib>=1.3
+pytest>=7.4
+streamlit>=1.32
+plotly>=5.20

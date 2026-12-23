@@ -1,0 +1,11 @@
+{
+  "best_model": "RandomForest",
+  "n_traces": 15,
+  "total_references": 3480000,
+  "window": 4096,
+  "cache_size": 64,
+  "beats_best_static": "13/15",
+  "mean_improvement": 0.0006507515447515599,
+  "mean_gap_to_opt": 0.06647266054316053,
+  "runtime_seconds": 832.8
+}

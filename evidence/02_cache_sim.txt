@@ -1,0 +1,4 @@
+FIFO: hits=138469 faults=101531 fault_rate=0.4230
+LRU: hits=145992 faults=94008 fault_rate=0.3917
+LFU: hits=29472 faults=210528 fault_rate=0.8772
+ARC: hits=147487 faults=92513 fault_rate=0.3855

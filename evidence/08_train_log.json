@@ -1,0 +1,24 @@
+{
+  "model": "RandomForest",
+  "train_accuracy": 0.9666666666666667,
+  "classes": [
+    "FIFO",
+    "LRU",
+    "LFU",
+    "ARC"
+  ],
+  "n_samples": 840,
+  "n_features": 10,
+  "feature_importances": {
+    "mean_reuse": 0.08980070892804234,
+    "p90_reuse": 0.10368173001581003,
+    "sequentiality": 0.17132025423694966,
+    "working_set": 0.06195009161169307,
+    "gini_skew": 0.08223173868452306,
+    "reuse_cv": 0.12426903761045593,
+    "max_run_ratio": 0.15128817608212836,
+    "distinct_ratio": 0.06071035339928172,
+    "hot20_share": 0.09194107183784155,
+    "cache_pressure": 0.06280683759327431
+  }
+}
